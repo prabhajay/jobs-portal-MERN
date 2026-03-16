@@ -1,11 +1,13 @@
 ### Your Backend Now Supports
 ✔ Authentication
+✔ Role-based access
 ✔ Job CRUD
-✔ Application CRUD
-✔ Search Jobs
-✔ Filter Jobs
+✔ Application system
+✔ Search & filters
 ✔ Pagination
-✔ Sorting
+✔ Employer dashboard
+✔ Resume upload
+✔ Bookmark jobs
 
 ### Test APIs
 ## Get all jobs
@@ -46,3 +48,6 @@ GET http://localhost:5000/api/jobs?sort=-salary
 
 ### Final API Example
 GET /api/jobs?keyword=react&location=canada&page=1&limit=5&sort=-createdAt
+
+### Dashboard
+GET http://localhost:5000/api/dashboard/employer

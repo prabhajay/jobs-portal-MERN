@@ -4,6 +4,7 @@ const connectDB = require('./config/db'); // your DB connection file
 const authRoutes = require('./routes/authRoutes');
 const jobRoutes = require("./routes/jobRoutes");
 const applicationRoutes = require("./routes/applicationRoutes");
+const dashboardRoutes = require("./routes/dashboardRoutes");
 
 // Existing code
 dotenv.config();
@@ -18,6 +19,7 @@ app.use(express.json()); // Parse JSON body
 app.use('/api/auth', authRoutes);
 app.use("/api/jobs", jobRoutes);
 app.use("/api/app", applicationRoutes);
+app.use("/api/dashboard", dashboardRoutes);
 
 
 
